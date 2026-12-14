@@ -1,0 +1,3 @@
+SERI RASA FULL LAYAR - NAVIGASI AKTIF
+Ekstrak ZIP, lalu buka index.html. Menu Beranda, Menu, Tentang Kami, dan Kontak sekarang memiliki area klik di bagian header pada SEMUA halaman. Tautan Shopee dan tautan sosial dari PDF juga dipertahankan.
+Pada halaman Menu: tombol Premium menggulir ke produk premium, tombol Standar menggulir ke produk standar, dan gambar peta di footer membuka Google Maps.
