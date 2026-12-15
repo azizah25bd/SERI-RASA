@@ -1,0 +1,44 @@
+SERI RASA — WEBSITE REVISI ANIMASI & RESPONSIF (UNTUK REPOSITORY LAMA SERI-RASA)
+
+STRUKTUR HALAMAN
+- index.html: COVER/pembuka tersendiri, tidak sama dengan Beranda.
+- beranda.html: Beranda utama, dengan header navigasi, video produk, judul, tagline, CTA, lalu bagian keunggulan, best seller, Tentang Kami, dan footer.
+- menu.html: halaman pilihan Premium dan Standar.
+- premium.html: detail kemasan Premium.
+- standar.html: detail kemasan Standar.
+- tentang.html: profil dan cerita Seri Rasa.
+- kontak.html: kontak dan lokasi usaha.
+
+ANIMASI & RESPONSIVITAS
+- Video pada cover dan Beranda menggunakan autoplay, muted, loop, playsinline.
+- Jika autoplay diblokir browser HP, tombol “Putar video” akan muncul.
+- Cover memiliki animasi masuk pada logo, judul, video, dan tombol navigasi.
+- Beranda memiliki animasi masuk pada judul, tagline, CTA, serta video yang bergerak.
+- Halaman Menu, Premium, Standar, Tentang Kami, dan Kontak memiliki animasi masuk, kilau dekoratif, dan efek sorot kartu produk yang tidak menutupi tombol.
+- Animasi mengikuti pengaturan Reduce Motion perangkat.
+- Lebar gambar dibatasi ke viewport agar tidak menimbulkan scroll horizontal.
+- Ruang pendek di bawah footer diisi warna footer, bukan ruang putih/cream kosong.
+
+CATATAN DESAIN
+Halaman Menu, Premium, Standar, Tentang Kami, Kontak, serta sebagian isi Beranda masih menggunakan komposisi Canva yang diekspor sebagai satu gambar PNG. Karena elemen di dalam PNG sudah menyatu, animasi objek satu per satu seperti di Canva belum dapat dipulihkan dari PNG tersebut. Revisi ini menambahkan animasi visual di atas komposisi tanpa mengubah isi desain, area tautan, dan hotspot.
+
+GOOGLE ANALYTICS
+Measurement ID: G-JCF59J2HG3
+Kode Google Analytics dipertahankan pada setiap halaman HTML, termasuk index.html.
+
+LINK YANG DIPERTAHANKAN
+- Link Google Maps pada halaman yang sudah memilikinya tidak diubah.
+- Link media sosial dan tombol pemesanan yang sudah ada dipertahankan.
+
+CARA UPLOAD KE GITHUB PAGES (REPOSITORY LAMA)
+1. Ekstrak ZIP ini.
+2. Buka folder hasil ekstrak SERI-RASA_REVISI_GA_LAMA.
+3. Pilih seluruh ISI folder ini: index.html, beranda.html, menu.html, premium.html, standar.html, tentang.html, kontak.html, PETUNJUK.txt, serta folder assets dan pages.
+4. Buka repository GitHub lama: azizah25bd/SERI-RASA, branch main.
+5. Hapus file/folder website lama di dalam repository, lalu unggah seluruh isi folder hasil ekstrak ke root repository. Jangan unggah folder pembungkus atau file ZIP.
+6. Pastikan index.html berada langsung di root repository, sejajar dengan beranda.html dan folder assets serta pages.
+7. Commit changes. Biarkan pengaturan GitHub Pages tetap memakai branch main dan folder /(root).
+8. Setelah deployment selesai, buka URL https://azizah25bd.github.io/SERI-RASA/ dan periksa semua halaman.
+
+PENTING
+Jangan menghapus folder assets atau pages. Semua gambar, poster, video, CSS, dan JavaScript yang diperlukan website berada di dalam kedua folder tersebut.
